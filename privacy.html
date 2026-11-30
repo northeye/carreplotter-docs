@@ -15,10 +15,10 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 21, 2026</p>
+<p class="updated">Last updated: December 9, 2026</p>
 
 <p>This policy describes how the CarReplotter app ("the app"), developed by Northeye Labs ("we"), handles your information.
-In short: <strong>the records of where you drove stay on your phone.</strong> The app has no account, no server, no ads and no analytics.</p>
+In short: <strong>the records of where you drove stay on your phone.</strong> The app has no account, no server that receives your trips, no ads and no analytics.</p>
 
 <h2>1. Information stored on your phone</h2>
 <p>The app stores the following only on your phone, in the app's private storage:</p>
@@ -28,6 +28,7 @@ In short: <strong>the records of where you drove stay on your phone.</strong> Th
   <li><strong>Information read from your car and adapter</strong>: the vehicle identification number (VIN) if the car provides it, and the names and Bluetooth addresses of adapters you connected to</li>
   <li>Settings, and addresses of trip starts and destinations looked up as described below</li>
   <li>The subscription status last checked with Google Play (whether you have Premium, and when it was checked)</li>
+  <li>Road data you downloaded, and the routes drawn with it (see "Road data" below)</li>
 </ul>
 <p>We do not receive any of this information. You can delete trips and vehicles in the app; uninstalling the app deletes all of it.</p>
 
@@ -41,6 +42,10 @@ Google's handling of this information is described in the <a href="https://polic
 Location information within the area of a saved place (such as your home) is not sent; the name you registered is shown instead of the address.</p>
 <h3>Weather on trips (off by default)</h3>
 <p>Only if you turn on "Record the weather on trips", the app sends the position at the start, breaks and end of a trip, rounded to two decimal places (about 1 km), to MET Norway (the Norwegian Meteorological Institute, api.met.no) to look up the weather. The app name and version are also sent. Your route is never sent.</p>
+<h3>Road data (Premium)</h3>
+<p>To draw sections where GPS dropped out (such as tunnels) along the roads, the app downloads the road data of the countries and regions you choose in the "Road data" settings (files we build from OpenStreetMap) from our distribution point on Cloudflare (roads.carreplotter.northeye.biz).
+If you have downloaded road data, the app also fetches the list of countries and regions when you open it, to check for newer versions. Routes are searched on your device; no location or trip information is sent.
+Cloudflare receives which country or region files you download, along with ordinary connection information such as your IP address and the app's name and version. We do not keep logs of these requests.</p>
 <h3>Current address on the meter and in the mini window (off by default)</h3>
 <p>Only if you turn on "Show the current address on the meter" and place "Location" on the meter, or turn on "Show current address" for the mini window, your current position is sent to the same address lookup service about once a minute while it is shown during recording (when you have moved 200 m or more), except within the area of a saved place.</p>
 <h3>Backups you set up</h3>
@@ -54,7 +59,7 @@ Location information within the area of a saved place (such as your home) is not
 You can trim the start and end of the trip by the time you choose. The adapter name, VIN and addresses are not included. On the recipient's phone, the start and destination positions are sent to that phone's address lookup service to show their addresses.</p>
 <h3>Subscriptions (Premium)</h3>
 <p>Purchases, payments and cancellations of Premium are handled by Google Play. The app only receives the status of your subscription from Google Play (whether you are subscribed and whether it renews automatically); it does not receive your payment information, such as card numbers.
-The subscription status is not sent to any server of ours (we do not run one). Google's handling of this information is described in the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>.</p>
+The subscription status is not sent to us (we do not run any server that receives information about you). Google's handling of this information is described in the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>.</p>
 <h3>Your OBD2 adapter</h3>
 <p>The app communicates with your OBD2 adapter over Bluetooth Low Energy or Wi-Fi to read values from your car. This communication stays between your phone and the adapter.</p>
 <h3>Support emails</h3>
